@@ -1,0 +1,9 @@
+runs/*/clean/
+runs/*/mixed/
+runs/*/separated/
+runs/*/separated3/
+runs/dryrun/
+runs/active_run.json
+data/noise/
+models/
+.ipynb_checkpoints/
